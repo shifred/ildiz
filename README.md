@@ -43,7 +43,7 @@ Keyin **ildiz** ilovasini oching va oʻzingizga nom tanlang. Kali birinchi ochil
 | | Mac | Windows |
 |---|---|---|
 | Tizim | macOS 14 yoki yangi | Windows 11 yoki Windows 10 (2004 va yangi) |
-| Protsessor | Apple M1 yoki yangi | 64 bitli Intel yoki AMD (ARM uchun ham bor, lekin u hali sinalmagan) |
+| Protsessor | Apple M1 va undan yuqorilari | 64 bitli Intel yoki AMD (ARM uchun ham bor, lekin u hali sinalmagan) |
 | Xotira | kamida 8 GB | kamida 8 GB |
 | Boʻsh joy | kamida 10 GB | kamida 10 GB |
 
